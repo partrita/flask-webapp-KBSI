@@ -1,5 +1,7 @@
 # Web app for Mass spectrometry
 
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/)
+
 ![](./screenshot.png)
 
 Flask webapp for Mass spectrometry data analysis, optimized for KBSI workflows.
